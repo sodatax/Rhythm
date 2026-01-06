@@ -11,8 +11,9 @@ int main() {
     bn::backdrop::set_color(bn::color(31, 0, 0));
 
     auto dot = bn::sprite_items::dot.create_sprite(0, 0);
+    dot.set_scale(2.0f, 2.0f);
 
-    bn::fixed speed = 5.5;
+    bn::fixed speed = 3.0;
 
     while(true) {
         if(bn::keypad::left_held()) {
